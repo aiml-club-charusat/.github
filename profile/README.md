@@ -1,4 +1,4 @@
-# 🤖 AIML Club | CSPIT
+# 🤖 AIML Club | CSPIT CSE
 
 Welcome to the official GitHub page of the **Artificial Intelligence & Machine Learning (AIML) Club** at **Charusat University**.
 
